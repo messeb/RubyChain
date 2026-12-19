@@ -1,0 +1,9 @@
+* text=auto eol=lf
+
+# Sample graphs are stored with CRLF; keep them byte-for-byte
+examples/files/*.txt -text
+
+# Keep repository metadata out of `git archive`
+.github/ export-ignore
+.gitignore export-ignore
+.gitattributes export-ignore
